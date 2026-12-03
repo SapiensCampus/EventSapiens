@@ -1,0 +1,50 @@
+
+# Temenos HACKZ'26 - EventSapiens Listing
+
+title = "Temenos HACKZ'26 - All India Inter-Collegiate Hackathon"
+
+description = "Temenos HACKZ'26 is an All India Inter-Collegiate Hackathon organised by the Computer Science and Engineering Association (CSEA), College of Engineering Guindy, Anna University, under the ISEA Project Phase III. The event is supported by Temenos and IBM, bringing together student innovators to develop impactful technology solutions. Featuring an online idea submission round followed by a 24-hour offline grand finale at CEG, Chennai, HACKZ'26 provides a platform for collaboration, innovation and problem-solving. Total prize pool: Rs. 1,90,000."
+
+organizer = "Computer Science and Engineering Association (CSEA), College of Engineering Guindy, Anna University"
+
+category = "Hackathon"
+mode = "Hybrid"
+
+# Main Event Dates
+event_date = "2027-01-29"
+end_date = "2027-01-30"
+
+# Registration Details
+registration_deadline = "2026-12-15"
+registration_url = "https://hackz.cseaceg.org.in/"
+fee = "Free"
+
+# Location
+city = "Chennai"
+venue = "College of Engineering Guindy, Anna University, Chennai"
+
+# Search Tags
+tags = [
+    "Hackathon",
+    "Temenos",
+    "Cybersecurity",
+    "Innovation",
+    "Technology",
+    "Students",
+    "Inter-Collegiate"
+]
+
+website = "https://hackz.cseaceg.org.in/"
+
+# Event Stages
+
+[[stages]]
+name = "Round 1 - Online Idea Submission"
+date = "2026-12-15"
+mode = "Online"
+
+[[stages]]
+name = "Round 2 - 24-Hour Offline Grand Finale"
+date = "2027-01-29"
+mode = "Offline"
+venue = "College of Engineering Guindy, Anna University, Chennai"
