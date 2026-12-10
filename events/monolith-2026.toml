@@ -1,0 +1,13 @@
+title = "MONOLITH 2026"
+description = "MONOLITH is a two-day festival for students who want to move from ideas to working solutions. Day 1 is a management summit with an industry speaker, a networking quest and a team pitch challenge. Day 2 is a Sprintathon where teams build technology solutions to real-world problems. Join for one day or both."
+organizer = "Sri Sairam Engineering College"
+category = "Hackathon"
+mode = "Offline"
+event_date = "2026-12-22"
+end_date = "2026-12-23"
+registration_deadline = "2026-12-15"
+registration_url = "https://monolith.sbctems.tech/"
+city = "Tambaram, Chennai"
+venue = "Apple Hall"
+fee = "200/Both Day"
+tags = ["Hackathon", "Management Summit", "Event"]
