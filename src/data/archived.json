@@ -1,5 +1,63 @@
 [
   {
+    "title": "Temenos HACKZ'26 - All India Inter-Collegiate Hackathon",
+    "description": "Temenos HACKZ'26 is an All India Inter-Collegiate Hackathon organised by the Computer Science and Engineering Association (CSEA), College of Engineering Guindy, Anna University, under the ISEA Project Phase III. The event is supported by Temenos and IBM, bringing together student innovators to develop impactful technology solutions. Featuring an online idea submission round followed by a 24-hour offline grand finale at CEG, Chennai, HACKZ'26 provides a platform for collaboration, innovation and problem-solving. Total prize pool: Rs. 1,90,000.",
+    "organizer": "Computer Science and Engineering Association (CSEA), College of Engineering Guindy, Anna University",
+    "category": "Hackathon",
+    "mode": "Hybrid",
+    "event_date": "2027-01-29",
+    "end_date": "2027-01-30",
+    "registration_deadline": "2026-12-15",
+    "registration_url": "https://hackz.cseaceg.org.in/",
+    "fee": "Free",
+    "city": "Chennai",
+    "venue": "College of Engineering Guindy, Anna University, Chennai",
+    "tags": [
+      "Hackathon",
+      "Temenos",
+      "Cybersecurity",
+      "Innovation",
+      "Technology",
+      "Students",
+      "Inter-Collegiate"
+    ],
+    "website": "https://hackz.cseaceg.org.in/",
+    "stages": [
+      {
+        "name": "Round 1 - Online Idea Submission",
+        "date": "2026-12-15",
+        "mode": "Online"
+      },
+      {
+        "name": "Round 2 - 24-Hour Offline Grand Finale",
+        "date": "2027-01-29",
+        "mode": "Offline",
+        "venue": "College of Engineering Guindy, Anna University, Chennai"
+      }
+    ],
+    "id": "temenos-hackz-26-ceg-anna-university"
+  },
+  {
+    "title": "MONOLITH 2026",
+    "description": "MONOLITH is a two-day festival for students who want to move from ideas to working solutions. Day 1 is a management summit with an industry speaker, a networking quest and a team pitch challenge. Day 2 is a Sprintathon where teams build technology solutions to real-world problems. Join for one day or both.",
+    "organizer": "Sri Sairam Engineering College",
+    "category": "Hackathon",
+    "mode": "Offline",
+    "event_date": "2026-12-22",
+    "end_date": "2026-12-23",
+    "registration_deadline": "2026-12-15",
+    "registration_url": "https://monolith.sbctems.tech/",
+    "city": "Tambaram, Chennai",
+    "venue": "Apple Hall",
+    "fee": "200/Both Day",
+    "tags": [
+      "Hackathon",
+      "Management Summit",
+      "Event"
+    ],
+    "id": "monolith-2026"
+  },
+  {
     "title": "K! Hacks 4.0",
     "description": "K! Hacks 4.0 is a national-level hackathon organized by CEG Tech Forum, Anna University. The event consists of two rounds: an online idea submission round followed by a 24-hour offline hackathon. Participants can develop innovative solutions in domains including Women Empowerment, FinTech, Health Tech, Disaster Management, Environment & Sustainability, and Agentic AI. Top 25 teams will be shortlisted for the offline finale. Winners will receive cash prizes and an opportunity to showcase their projects at Kurukshetra 2027.",
     "organizer": "CEG Tech Forum, Anna University",
